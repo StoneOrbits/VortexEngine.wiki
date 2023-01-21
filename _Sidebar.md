@@ -1,1 +1,1 @@
-[FAQ](https://github.com/StoneOrbits/VortexEngine/wiki/FAQ)
+[FAQ](https://github.com/StoneOrbits/VortexEngine/wiki/Frequently-Asked-Questions-(FAQ))
